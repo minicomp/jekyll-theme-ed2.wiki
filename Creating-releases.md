@@ -1,8 +1,8 @@
 _Note: these are from my personal notes and they need to be cleaned up --@karlstolley_
 
-1. Create a release branch (e.g., `2.0.3` -> no v.)
+1. Create a release branch off of `master` (e.g., `git checkout -b 2.0.3` -> no v.)
 2. Make a bump to the `VERSION` constant in the `/lib/jted2.rb` file
-3. Create a Git tag on the tip of the release branch (e.g., `git tag v2.0.3`) -> with a v.
+3. Create a Git tag on the tip of the release branch (e.g., `git tag v2.0.3` -> with a v.)
 4. Push the tag up to GitHub `git push origin v2.0.3`
 5. Cut the gem: `gem build jekyll-theme-ed2.gemspec` — it will drop right inside the `jekyll-theme-ed2` working directory, but will be ignored by the `.gitignore` file
 6. Sign into rubygems.org if necessary (`gem signin`)
